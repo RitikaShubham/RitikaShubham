@@ -25,11 +25,11 @@ Currently working on real-world VLSI projects with proper design and verificatio
 
 ---
 
-## 📂 Featured Projects (Coming Soon)
+## 📂 Featured Projects
 
-* 🔹 ALU Design with Testbench
-* 🔹 Traffic Light Controller (FSM)
-* 🔹 UART Design
+* 🔹 ALU Design with Testbench (In Progress)
+* 🔹 Traffic Light Controller (FSM) (In Progress)
+* 🔹 UART Design (Planned)
 
 ---
 
