@@ -1,45 +1,76 @@
 # Hi, I'm Ritika 👋
 
-### Aspiring VLSI Engineer | RTL Design | Verilog
+## Verification Engineer | RTL Design | Functional Verification
 
-I am focused on building strong fundamentals in Digital Design and RTL development.
-Currently working on real-world VLSI projects with proper design and verification.
+Electronics & Telecommunication Engineer passionate about semiconductor design and ASIC verification.
 
----
-
-## 🚀 Current Work
-
-* Designing ALU using Verilog
-* Building FSM-based systems
-* Working on UART communication design
+I enjoy designing digital hardware, developing verification environments, debugging RTL, and understanding computer architecture.
 
 ---
 
-## 🛠 Skills
+## About Me
 
-* Verilog HDL
-* Digital Electronics
-* Testbench Development
-* Simulation (ModelSim / Vivado)
-* Basic Linux
-
----
-
-## 📂 Featured Projects
-
-* 🔹 ALU Design with Testbench (In Progress)
-* 🔹 Traffic Light Controller (FSM) (In Progress)
-* 🔹 UART Design (Planned)
+• RTL Design using Verilog HDL
+• Functional Verification
+• Digital Logic Design
+• Finite State Machine (FSM)
+• Computer Architecture
+• Waveform Debugging
+• Timing Analysis
+• Linux
 
 ---
 
-## 🎯 Goal
+## Current Projects
 
-To start my career in VLSI/ASIC design and contribute to real chip development.
+• RISC-V Processor Design & Verification
+• UART Controller Design & Verification
+• FIFO Design & Functional Verification
 
 ---
 
-## 📫 Contact
+## Skills
 
-* LinkedIn: Ritika Shubham (URL: www.linkedin.com/in/ritika-shubham-6188b7253) 
-* Email: ritikaofficial209@gmail.com
+### Languages
+
+- Verilog HDL
+- SystemVerilog
+- C
+- C++
+
+### Verification
+
+- Testbench Development
+- Functional Verification
+- Waveform Analysis
+- Simulation
+- Assertions (Learning)
+
+### Tools
+
+- ModelSim
+- GTKWave
+- EDA Playground
+- Git
+- GitHub
+- Linux
+
+---
+
+## Currently Learning
+
+- Advanced SystemVerilog
+- UVM
+- ASIC Verification
+- Computer Architecture
+
+---
+
+## Let's Connect
+
+LinkedIn:
+(your linkedin)
+
+Email:
+ritikaofficial209@gmail.com
+
